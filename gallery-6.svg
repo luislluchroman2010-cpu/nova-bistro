@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Barra de cócteles con copas y botellas">
+  <defs>
+    <linearGradient id="barra" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241d15"/>
+      <stop offset="1" stop-color="#0d0b09"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="#0b0a09"/>
+  <g fill="#C6A66B" opacity="0.2">
+    <circle cx="120" cy="90" r="24"/>
+    <circle cx="260" cy="70" r="16"/>
+    <circle cx="520" cy="80" r="22"/>
+    <circle cx="690" cy="100" r="18"/>
+  </g>
+  <rect x="0" y="380" width="800" height="220" fill="url(#barra)"/>
+  <rect x="0" y="370" width="800" height="16" fill="#C6A66B" opacity="0.5"/>
+  <g>
+    <rect x="120" y="220" width="50" height="150" rx="6" fill="#3b2a17" stroke="#C6A66B" stroke-opacity="0.6"/>
+    <rect x="132" y="180" width="26" height="40" fill="#3b2a17"/>
+    <rect x="132" y="165" width="26" height="18" fill="#C6A66B"/>
+    <rect x="128" y="250" width="34" height="50" fill="#C6A66B" opacity="0.5"/>
+  </g>
+  <g>
+    <rect x="280" y="230" width="40" height="140" rx="4" fill="#2a2a2a" stroke="#F7F3EB" stroke-opacity="0.3"/>
+    <rect x="290" y="205" width="20" height="26" fill="#2a2a2a"/>
+    <rect x="288" y="300" width="24" height="40" fill="#8fb36b" opacity="0.6"/>
+  </g>
+  <g>
+    <path d="M430 330 L470 330 L460 300 L440 300 Z" fill="#F7F3EB" opacity="0.35"/>
+    <line x1="450" y1="330" x2="450" y2="362" stroke="#F7F3EB" stroke-opacity="0.5" stroke-width="2"/>
+    <ellipse cx="450" cy="364" rx="18" ry="4" fill="#F7F3EB" opacity="0.4"/>
+  </g>
+  <g>
+    <path d="M560 330 L600 330 L590 300 L570 300 Z" fill="#e0603c" opacity="0.6"/>
+    <line x1="580" y1="330" x2="580" y2="362" stroke="#F7F3EB" stroke-opacity="0.5" stroke-width="2"/>
+    <ellipse cx="580" cy="364" rx="18" ry="4" fill="#F7F3EB" opacity="0.4"/>
+  </g>
+  <g>
+    <path d="M660 330 L700 330 L690 300 L670 300 Z" fill="#C6A66B" opacity="0.55"/>
+    <line x1="680" y1="330" x2="680" y2="362" stroke="#F7F3EB" stroke-opacity="0.5" stroke-width="2"/>
+    <ellipse cx="680" cy="364" rx="18" ry="4" fill="#F7F3EB" opacity="0.4"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Soufflé de chocolate con helado de vainilla">
+  <rect width="800" height="600" fill="#17130f"/>
+  <ellipse cx="400" cy="420" rx="260" ry="50" fill="#0e0c0a"/>
+  <path d="M260 420 L280 330 Q400 280 520 330 L540 420 Q400 455 260 420 Z" fill="#F7F3EB" opacity="0.92"/>
+  <ellipse cx="400" cy="330" rx="120" ry="28" fill="#4a2c1b"/>
+  <path d="M300 330 Q400 260 500 330" fill="#5b3620" opacity="0.9"/>
+  <ellipse cx="400" cy="330" rx="90" ry="18" fill="#6e4426" opacity="0.6"/>
+  <g>
+    <ellipse cx="455" cy="300" rx="26" ry="22" fill="#F7F3EB"/>
+    <ellipse cx="455" cy="296" rx="22" ry="16" fill="#fff6dc"/>
+    <path d="M440 294 Q455 280 470 294" fill="none" stroke="#C6A66B" stroke-width="2"/>
+  </g>
+  <path d="M520 150 L470 230" stroke="#C6A66B" stroke-width="3" opacity="0.7"/>
+  <circle cx="520" cy="146" r="7" fill="#C6A66B"/>
+</svg>

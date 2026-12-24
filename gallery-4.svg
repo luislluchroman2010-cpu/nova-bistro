@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ceviche de camarón en bowl de cerámica">
+  <rect width="800" height="600" fill="#1d1f1c"/>
+  <path d="M170 300 Q170 500 400 500 Q630 500 630 300 Z" fill="#F7F3EB" opacity="0.92"/>
+  <ellipse cx="400" cy="300" rx="230" ry="60" fill="#efe8da"/>
+  <ellipse cx="400" cy="300" rx="190" ry="44" fill="#e7dccb"/>
+  <g>
+    <circle cx="340" cy="290" r="22" fill="#f08a6b"/>
+    <circle cx="400" cy="280" r="20" fill="#f29c7e"/>
+    <circle cx="460" cy="296" r="22" fill="#f08a6b"/>
+    <circle cx="380" cy="310" r="18" fill="#f5a88e"/>
+    <circle cx="430" cy="312" r="18" fill="#f5a88e"/>
+  </g>
+  <g fill="#8fb36b">
+    <circle cx="300" cy="300" r="7"/>
+    <circle cx="500" cy="284" r="7"/>
+    <circle cx="420" cy="265" r="6"/>
+  </g>
+  <g fill="#C6A66B">
+    <circle cx="360" cy="330" r="4"/>
+    <circle cx="470" cy="320" r="4"/>
+  </g>
+  <path d="M120 180 L280 130" stroke="#C6A66B" stroke-width="3" opacity="0.6"/>
+  <circle cx="115" cy="178" r="8" fill="#C6A66B" opacity="0.8"/>
+</svg>

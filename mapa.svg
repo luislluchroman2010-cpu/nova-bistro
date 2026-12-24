@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Mapa ilustrativo con ubicación ficticia">
+  <rect width="800" height="560" fill="#1a1a1a"/>
+
+  <!-- Mar / bahía (ilustrativo) -->
+  <path d="M0 0 H800 V110 Q640 150 520 120 Q420 95 330 150 Q220 210 90 170 Q40 155 0 170 Z" fill="#132029"/>
+  <text x="620" y="60" fill="#5d7a8c" font-family="Montserrat, Arial, sans-serif" font-size="14" letter-spacing="4">BAHÍA (ILUSTRATIVO)</text>
+
+  <!-- Manzanas -->
+  <g fill="#222222">
+    <rect x="60" y="230" width="120" height="70" rx="4"/>
+    <rect x="220" y="230" width="140" height="70" rx="4"/>
+    <rect x="400" y="230" width="90" height="70" rx="4"/>
+    <rect x="530" y="230" width="210" height="70" rx="4"/>
+    <rect x="60" y="340" width="120" height="90" rx="4"/>
+    <rect x="220" y="340" width="140" height="90" rx="4"/>
+    <rect x="400" y="340" width="90" height="90" rx="4"/>
+    <rect x="530" y="340" width="210" height="90" rx="4"/>
+    <rect x="60" y="460" width="680" height="60" rx="4"/>
+  </g>
+
+  <!-- Calles -->
+  <g stroke="#3a3a3a" stroke-width="14" fill="none">
+    <path d="M0 215 H800"/>
+    <path d="M200 160 V560"/>
+    <path d="M380 215 V560"/>
+    <path d="M510 215 V560"/>
+  </g>
+  <g stroke="#C6A66B" stroke-opacity="0.35" stroke-width="2" fill="none" stroke-dasharray="6 6">
+    <path d="M0 330 H800"/>
+  </g>
+
+  <!-- Nombres de calles (ficticias) -->
+  <g fill="#8c8576" font-family="Montserrat, Arial, sans-serif" font-size="12" letter-spacing="2">
+    <text x="20" y="210">CALLE DEMOSTRACIÓN</text>
+    <text x="212" y="180" transform="rotate(-90 212 180)">AV. EJEMPLO</text>
+  </g>
+
+  <!-- Marcador de ubicación ficticia -->
+  <g transform="translate(470 290)">
+    <circle r="34" fill="#C6A66B" opacity="0.15"/>
+    <circle r="20" fill="#C6A66B" opacity="0.3"/>
+    <path d="M0 -26 C-14 -26 -22 -15 -22 -4 C-22 10 0 26 0 26 C0 26 22 10 22 -4 C22 -15 14 -26 0 -26 Z" fill="#C6A66B"/>
+    <circle cy="-6" r="7" fill="#111111"/>
+  </g>
+
+  <!-- Etiqueta -->
+  <g transform="translate(500 240)">
+    <rect x="0" y="-18" width="200" height="34" rx="17" fill="#111111" stroke="#C6A66B" stroke-width="1.5"/>
+    <text x="100" y="4" text-anchor="middle" fill="#F7F3EB" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">NOVA BISTRO · FICTICIO</text>
+  </g>
+
+  <!-- Escala y aviso -->
+  <g font-family="Montserrat, Arial, sans-serif" font-size="11" fill="#8c8576">
+    <text x="20" y="545">Mapa ilustrativo para demostración. No es cartografía real.</text>
+  </g>
+</svg>

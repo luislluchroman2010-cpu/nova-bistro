@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Platillo de atún con aguacate">
+  <rect width="800" height="600" fill="#1a1a1a"/>
+  <circle cx="400" cy="320" r="230" fill="#111111" stroke="#C6A66B" stroke-opacity="0.5" stroke-width="2"/>
+  <circle cx="400" cy="320" r="170" fill="#222222"/>
+  <g>
+    <circle cx="340" cy="290" r="55" fill="#b5474a" opacity="0.85"/>
+    <circle cx="340" cy="290" r="38" fill="#c9605f" opacity="0.9"/>
+    <path d="M410 250 Q460 300 430 360 Q400 395 370 350 Q380 300 410 250 Z" fill="#8fb36b" opacity="0.9"/>
+    <ellipse cx="450" cy="340" rx="45" ry="32" fill="#a8d08a" opacity="0.85"/>
+    <circle cx="390" cy="390" r="10" fill="#e8b33a"/>
+    <circle cx="300" cy="360" r="8" fill="#e8b33a"/>
+    <circle cx="480" cy="280" r="6" fill="#C6A66B"/>
+  </g>
+  <rect x="40" y="520" width="200" height="8" rx="4" fill="#C6A66B" opacity="0.4"/>
+</svg>
